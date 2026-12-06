@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Výkup kovov</title>
+  <meta name="description" content="Výkup kovov a druhotných surovín – aktuálny cenník">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <strong id="brand" class="brand"></strong>
+      <div class="nav-links">
+        <a href="#cennik" data-i18n="navPrices"></a>
+        <a href="#o-nas" data-i18n="navAbout"></a>
+        <a href="#kontakt" data-i18n="navContact"></a>
+      </div>
+    </nav>
+    <div class="hero-inner">
+      <h1 id="company"></h1>
+      <p id="tagline" class="tagline"></p>
+      <div class="hero-actions">
+        <a class="btn" href="#cennik" data-i18n="ctaPrices"></a>
+        <a class="btn btn-ghost" id="callBtn" data-i18n="ctaCall"></a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="cennik" class="section">
+      <h2 data-i18n="pricesTitle"></h2>
+      <p class="muted"><span data-i18n="pricesNote"></span> <span id="updated"></span></p>
+      <input id="search" class="search" type="search">
+      <div id="prices" class="prices"><p class="muted" data-i18n="loading"></p></div>
+    </section>
+
+    <section id="o-nas" class="section alt">
+      <div class="inner">
+      <h2 data-i18n="aboutTitle"></h2>
+      <p id="about"></p>
+      <h3 data-i18n="hoursTitle"></h3>
+      <table id="hours" class="hours"></table>
+      </div>
+    </section>
+
+    <section id="kontakt" class="section">
+      <h2 data-i18n="contactTitle"></h2>
+      <ul class="contact">
+        <li><span data-i18n="phone"></span>: <a id="phone"></a></li>
+        <li><span data-i18n="email"></span>: <a id="email"></a></li>
+        <li><span data-i18n="address"></span>: <span id="address"></span></li>
+      </ul>
+      <div id="map" class="map"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span id="footer"></span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
